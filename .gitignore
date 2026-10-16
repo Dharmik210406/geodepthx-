@@ -1,0 +1,35 @@
+# Datasets and archives (do not upload large dataset files to git)
+NYU_Depth.zip
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+data/
+datasets/nyu_data/
+nyu_data/
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.whl
+
+# Training outputs & checkpoints
+checkpoints/
+logs/
+outputs/
+*.pth
+*.pt
+*.onnx
+
+# IDE / OS files
+.vscode/
+.idea/
+desktop.ini
+.DS_Store

@@ -1,0 +1,23 @@
+# Geo-DepthX Requirements
+# Core deep learning framework
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Numerical, array operations, and scientific computing
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Image I/O and computer vision
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Backbone vision models and utilities
+timm>=0.9.12
+
+# Progress tracking and metrics logging
+tqdm>=4.66.0
+tensorboard>=2.15.0
+
+# Modern NPU / Hardware runtime acceleration
+onnx>=1.15.0
+onnxruntime>=1.17.0
