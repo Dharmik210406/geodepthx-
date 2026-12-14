@@ -256,6 +256,3 @@ python test_model.py
 
 For training changes, include the dataset configuration, command, hardware, epochs, and resulting loss or metrics when reporting results.
 
-## License
-
-Add a license file before distributing or publishing this repository. Until a license is included, the repository's default terms should be treated as unspecified.
